@@ -39,7 +39,7 @@ function Contact() {
             {/* Contact details */}
             <div className="mt-12 space-y-6">
               <a
-                href="mailto:hello@example.com"
+                href="mailto:modestarkabasinguzi@gmail.com"
                 className="group flex items-center gap-5"
               >
                 <div className="flex h-11 w-11 items-center justify-center rounded-full border border-gold/40 text-gold transition-colors duration-300 group-hover:bg-gold group-hover:text-navy">
@@ -52,7 +52,7 @@ function Contact() {
                   </p>
 
                   <p className="mt-1 text-sm text-white transition-colors duration-300 group-hover:text-gold">
-                    hello@example.com
+                    modestarkabasinguzi@gmail.com
                   </p>
                 </div>
               </a>
@@ -68,13 +68,13 @@ function Contact() {
                   </p>
 
                   <p className="mt-1 text-sm text-white">
-                    Location to be added
+                    Kikuube District, Uganda.
                   </p>
                 </div>
               </div>
 
               <a
-                href="#"
+                href="https://www.linkedin.com/in/kabasinguzi-modestar-107319372/"
                 className="group flex items-center gap-5"
               >
                 <div className="flex h-11 w-11 items-center justify-center rounded-full border border-gold/40 text-gold transition-colors duration-300 group-hover:bg-gold group-hover:text-navy">

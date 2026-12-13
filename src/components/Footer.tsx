@@ -108,7 +108,7 @@ function Footer() {
               </a>
 
               <p className="text-sm leading-6 text-white/40">
-                Location to be added
+                Kikuube District, Uganda.
               </p>
 
               <a
